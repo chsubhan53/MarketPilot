@@ -1,0 +1,49 @@
+﻿{
+    "name":  "marketpilot-command-center",
+    "version":  "3.0.0",
+    "private":  true,
+    "description":  "MarketPilot Command Center - multi-profile Facebook Marketplace listing assistant for Windows",
+    "author":  "Hafiz Subhan Ali",
+    "main":  "main.js",
+    "scripts":  {
+                    "start":  "electron .",
+                    "test":  "node scripts/run-tests.js",
+                    "check":  "node scripts/check-syntax.js",
+                    "dist":  "electron-builder --win nsis --x64",
+                    "pack":  "electron-builder --win dir --x64"
+                },
+    "devDependencies":  {
+                            "electron":  "^45.5.0",
+                            "electron-builder":  "^26.0.0"
+                        },
+    "build":  {
+                  "appId":  "com.chsubhan53.marketpilot.commandcenter",
+                  "productName":  "MarketPilot Command Center",
+                  "directories":  {
+                                      "output":  "dist"
+                                  },
+                  "files":  [
+                                "main.js",
+                                "preload.js",
+                                "src/**/*",
+                                "package.json",
+                                "vendor/**/*"
+                            ],
+                  "win":  {
+                              "target":  [
+                                             {
+                                                 "target":  "nsis",
+                                                 "arch":  [
+                                                              "x64"
+                                                          ]
+                                             }
+                                         ]
+                          },
+                  "nsis":  {
+                               "oneClick":  false,
+                               "perMachine":  false,
+                               "allowToChangeInstallationDirectory":  true,
+                               "deleteAppDataOnUninstall":  false
+                           }
+              }
+}

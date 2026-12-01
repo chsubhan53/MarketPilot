@@ -1,0 +1,41 @@
+﻿#marketpilot-extension-pair {
+  position: fixed;
+  z-index: 2147483647;
+  right: 18px;
+  bottom: 18px;
+  width: 285px;
+  padding: 16px;
+  border: 1px solid #5364a0;
+  border-radius: 12px;
+  background: #101a35;
+  color: #edf2ff;
+  box-shadow: 0 10px 35px #0008;
+  font: 13px/1.5 "Segoe UI", Arial, sans-serif;
+}
+#marketpilot-extension-pair .mp-pair-title {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+#marketpilot-extension-pair .mp-pair-status {
+  color: #b8c5e8;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+#marketpilot-extension-pair .mp-pair-button {
+  width: 100%;
+  border: 0;
+  border-radius: 7px;
+  padding: 10px;
+  color: white;
+  background: #5269df;
+  font-weight: 700;
+  cursor: pointer;
+}
+#marketpilot-extension-pair .mp-pair-button:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+#marketpilot-extension-pair .mp-pair-success {
+  background: #18794e;
+}

@@ -1,0 +1,39 @@
+node_modules/
+dist/
+out/
+*.log
+.env
+.env.*
+# Local runtime data - never commit (Chrome profiles, cookies, sessions)
+profiles/
+chrome/
+User Data/
+*.sqlite
+*.db
+Cookies*
+Login Data*
+Local State
+# MarketPilot local data and private files
+backups/
+tmp-marketplace-drafts/
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+secrets/
+private/
+
+# Local backup files
+*.bak
+*.broken-*
+
+# Exclude development backups and duplicate copies
+**/backup*/
+**/*backup*
+**/* - Copy.*
+*.bak
+
+# Additional local backup artifacts
+*.before-fix
+*.bak

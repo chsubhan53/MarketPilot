@@ -1,0 +1,25 @@
+body { display: flex; flex-direction: column; padding: 16px 22px 12px; gap: 12px; }
+.ahead { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; gap: 16px; }
+.ahead h2 { font-size: 20px; margin-top: 3px; }
+.avatar { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; font-weight: 800; background: linear-gradient(135deg, var(--blue), var(--violet)); }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); }
+.tab { background: none; border: 0; color: var(--muted); padding: 10px 14px; display: flex; align-items: center; gap: 8px; border-bottom: 2px solid transparent; font-size: 13px; }
+.tab:hover { color: var(--text); } .tab.active { color: #fff; border-bottom-color: var(--blue); }
+.aview { flex: 1; overflow-y: auto; padding: 4px 4px 14px; }
+.toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; gap: 10px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 14px; }
+.card { padding: 16px; } .card strong { display: block; font-size: 28px; margin: 8px 0 2px; }
+.panel { padding: 18px; } .panel h3 { font-size: 14px; margin-bottom: 12px; }
+.lcard { padding: 16px; margin-bottom: 12px; }
+.lcard h4 { font-size: 14px; margin-bottom: 4px; }
+.lcard .desc { white-space: pre-wrap; color: var(--muted); font-size: 12px; margin: 10px 0; max-height: 120px; overflow: auto; background: rgba(8, 13, 30, .5); padding: 10px; border-radius: 8px; }
+.thumbs { display: flex; gap: 6px; flex-wrap: wrap; }
+.thumb { width: 54px; height: 54px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line-strong); }
+.igrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.icard { padding: 8px; } .icard img { width: 100%; height: 130px; object-fit: cover; border-radius: 8px; display: block; margin-bottom: 8px; }
+.pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 8px; max-height: 190px; overflow: auto; margin-bottom: 8px; }
+.pick label { cursor: pointer; position: relative; display: block; }
+.pick input { position: absolute; top: 4px; left: 4px; }
+.pick img { width: 100%; height: 64px; object-fit: cover; border-radius: 6px; border: 1px solid var(--line-strong); display: block; }
+.lvl-error { color: var(--bad); } .lvl-warn { color: var(--warn); }
+.wide { max-width: 860px; }

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:;">
+  <title>MarketPilot Command Center</title>
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="mark">M</div><div><h1>MarketPilot</h1><span class="eyebrow">Command Center</span></div></div>
+      <nav id="nav"></nav>
+      <div class="side-bottom">
+        <div class="sys"><span class="dot"></span><span id="sysline">Starting…</span></div>
+        <div class="owner">Owned by Hafiz Subhan Ali<br><a href="#" data-link="instagram">@ch_subhan53</a> · <a href="#" data-link="github">GitHub</a></div>
+      </div>
+    </aside>
+    <main class="content">
+      <header class="top">
+        <div><div class="eyebrow" id="eyebrow">Workspace</div><h2 id="title">Overview</h2></div>
+        <div class="row"><button class="btn" id="refreshBtn" title="Refresh"><span data-i="refresh"></span> Refresh</button><button class="btn primary" id="addBtn"><span data-i="plus"></span> Add Profile</button></div>
+      </header>
+      <section id="view"></section>
+    </main>
+  </div>
+  <script src="../shared/common.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self';">
+  <title>MarketPilot Agent</title>
+  <link rel="stylesheet" href="assets/base.css">
+  <link rel="stylesheet" href="assets/agent.css">
+</head>
+<body>
+  <header class="ahead glass">
+    <div class="row">
+      <div class="avatar" id="avatar">?</div>
+      <div><div class="eyebrow">Profile Agent Dashboard</div><h2 id="pname">Loading…</h2></div>
+    </div>
+    <div class="row wrap" id="pills"></div>
+    <div class="row"><span class="pill info" title="This dashboard runs inside this Chrome profile">Running in this Chrome profile</span></div>
+  </header>
+  <nav class="tabs" id="tabs"></nav>
+  <main id="view" class="aview"></main>
+  <script src="assets/common.js"></script>
+  <script src="assets/api.js"></script>
+  <script src="assets/agent.js"></script>
+</body>
+</html>
