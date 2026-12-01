@@ -86,3 +86,8 @@ src/agent/               Dashboard UI that runs in Chrome (agent.html, agent.js,
 src/shared/              shared CSS + helpers
 test/                    automated tests (node:test)
 ```
+
+## User documentation
+
+- [Quick Start Guide](QUICK-START.md) — get started in a few minutes.
+- [Complete User Guide](USER-GUIDE.md) — profiles, products, listings, publishing workflow, privacy and troubleshooting.
