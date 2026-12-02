@@ -37,3 +37,7 @@ private/
 # Additional local backup artifacts
 *.before-fix
 *.bak
+
+# Required Facebook automation build files (override global dist/ exclusion)
+!vendor/facebook-automation/dist/
+!vendor/facebook-automation/dist/**
