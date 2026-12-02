@@ -27,7 +27,8 @@
                                 "preload.js",
                                 "src/**/*",
                                 "package.json",
-                                "vendor/**/*"
+                                "vendor/**/*",
+                                "agent-ui/dist/**/*"
                             ],
                   "win":  {
                               "target":  [
@@ -43,7 +44,10 @@
                                "oneClick":  false,
                                "perMachine":  false,
                                "allowToChangeInstallationDirectory":  true,
-                               "deleteAppDataOnUninstall":  false
-                           }
+                               "deleteAppDataOnUninstall":  false,
+                               "createDesktopShortcut":  true,
+                               "createStartMenuShortcut":  true
+                           },
+                  "shortcutName":  "MarketPilot Command Center"
               }
 }

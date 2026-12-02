@@ -1,5 +1,6 @@
 ﻿import fs from "node:fs";
 import path from "node:path";
+import os from "node:os";
 import {
   getFacebookSellerHubStats,
   saveDraftListing,
@@ -31,7 +32,7 @@ function validateInput(input) {
 async function saveOneDraft(input) {
   validateInput(input);
 
-  const baseDir = path.join(process.cwd(), "tmp-marketplace-drafts");
+  const baseDir = path.join(os.tmpdir(), "MarketPilot", "tmp-marketplace-drafts");
   fs.mkdirSync(baseDir, { recursive: true });
   const tempDir = fs.mkdtempSync(path.join(baseDir, "single-"));
   let page;
@@ -112,3 +113,4 @@ try {
 } finally {
   await closeContext().catch(() => {});
 }
+
